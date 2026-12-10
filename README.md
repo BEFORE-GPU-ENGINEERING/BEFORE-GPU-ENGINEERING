@@ -5,6 +5,8 @@
   <strong><span style="color: #ff0000; font-size: 1.2em; text-decoration: underline;">
     <a href="https://before-gpu-engineering.github.io/BEFORE-GPU-ENGINEERING/toc.html" style="color: #ff0000;">READ THE LIVE DIGITAL NOTEBOOK HERE</a>
   </span></strong>
+  <br><br>
+  <span>🌐 Translations: <a href="https://liziak112.github.io/BEFORE-GPU-ENGINEERING/"><strong>简体中文 (Simplified Chinese)</strong></a> (<a href="https://github.com/LIziak112/BEFORE-GPU-ENGINEERING">Repo</a>)</span>
 </div>
 
 <br>
